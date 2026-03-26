@@ -8,27 +8,26 @@
     <link rel='stylesheet' type='text/css' media='screen' href='../css/style.css'>
 </head>
 <body>
-    <h1><strong> Lista de Filmes para Assistir! 🍿 </strong></h1>
-    
-    <input type="text" id="listaFilmes" placeholder="Adicione um Filme a Lista">
-    <input type="text" id="listaGenero" placeholder="Qual o genêro do filme?">
-    <input type="text" id="listaStreaming" placeholder="Qual o Streaming?">
-    <input type="text" id="listaStatus" placeholder="Status (pendente/visto)">
+        <h1><strong> Lista de Filmes para Assistir! 🍿 </strong></h1>
+        
+        <input type="text" id="listaFilmes" placeholder="Adicione um Filme a Lista">
+        <input type="text" id="listaGenero" placeholder="Qual o genêro do filme?">
+        <input type="text" id="listaStreaming" placeholder="Qual o Streaming?">
+        <input type="text" id="listaStatus" placeholder="Status (pendente/visto)">
         <button class="btn-add" onclick="adicionar()">Adicionar</button>
-    
-    <table>
-        <thead>
-            <tr>
-                <th>Título do Filme</th>
-                <th>Gênero</th>
-                <th>Onde Assistir (Streaming)</th>
-                <th>Status (Pendente/Visto)</th>
-                <th>Ações</th>
-            </tr>
-        </thead>
-        <tbody id="tabela"></tbody>
-    </table>
-
-    <script src='../js/index.js'></script>
-</body>
-</html>
+        
+        <table class="noir-table">
+            <thead>
+                <tr>
+                    <th>Título do Filme</th>
+                    <th>Gênero</th>
+                    <th>Onde Assistir (Streaming)</th>
+                    <th>Status (Pendente/Visto)</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody id="tabela"></tbody>
+        </table>
+        <script src='../js/index.js'></script>
+    </body>
+    </html>
