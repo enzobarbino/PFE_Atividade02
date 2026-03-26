@@ -1,17 +1,22 @@
 :root {
-    --cor-fundo-principal: #121212;
-    --cor-fundo-tabela: #1E1E1E;
-    --cor-cabecalhos: #252525;
-    --cor-texto-principal: #E0E0E0;
-    --cor-destaque1: #FFD700;
-    --cor-destaque2: #E50914;
-    --cor-bordas-linhas: #333333;
+    --cor-fundo-principal: #E3F2FD;
+    --cor-fundo-tabela: #FFFFFF;
+    --cor-cabecalhos: #81C784;
+    --cor-texto-principal1: #263238;
+    --cor-texto-principal2: #FFFFFF;
+    --cor-destaque1: #FFB74D;
+    --cor-destaque2: #EF9A9A;
+    --cor-botao: #E57373;
+    --cor-botao-hover: #c82333;
+    --cor-bordas-linhas: #CFD8DC;
+    --cor-tabela-hover: #F0F7FF;
 
 }
 
 * {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
 body {
@@ -28,25 +33,25 @@ h1 {
 
 input {
     padding: 10px;
-    width: 250px;
+    width: 175px;
     border-radius: 5px;
-    border: solid 1px #ccc;
+    border: solid 1px var(--cor-bordas-linhas);
     outline: none;
 }
 
 .btn-add {
     padding: 10px 15px;
     border: none;
-    background: #28a745;
-    color: white;
+    background: var(--cor-botao);
+    color: var(--cor-texto-principal2);
     border-radius: 5px;
     cursor: pointer;
     margin-left: 5px;
     transition: 0.3s;
 }
 
-.btn-add:hover{
-    background: #218838;
+.btn-add:hover {
+    background: var(--cor-botao-hover);
 }
 
 table {
@@ -60,30 +65,30 @@ table {
 }
 
 th {
-    background: #252525;
-    color: white;
+    background: var(--cor-cabecalhos);
+    color: var(--cor-texto-principal);
     padding: 12px;
 }
 
 td {
     padding: 10px;
-    border-bottom: 1px solid #ddd;
+    border-bottom: 1px solid var(--cor-fundo-principal);
 }
 
 tr:hover {
-    background: #F1F1F1;
+    background: var(--cor-tabela-hover);
 }
 
 .btn-remover {
     padding: 6px 10px;
     border: none;
-    background: #dc3545;
-    color: white;
-    border-radius: 5px;
+    background: var(--cor-botao);
+    color: var(--cor-texto-principal2);
+    border-radius: 10px;
     cursor: pointer;
     transition: 0.3s;
 }
 
 .btn-remover:hover {
-    background: #c82333;
+    background: var(--cor-botao-hover);
 }
